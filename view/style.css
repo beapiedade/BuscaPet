@@ -1,0 +1,25 @@
+html {
+    background-color: blueviolet;
+}
+
+#table {
+    background-color: beige;
+    width: 95%;
+}
+
+.card {
+    background-color: brown;
+    width: fit-content;
+    padding: 8px;
+    border-radius: 12px;
+}
+
+#card_img {
+    width: 125px;
+    height: 125px;
+    border-radius: 12px;
+}
+
+#card_name {
+    margin: 8px 0;
+}
